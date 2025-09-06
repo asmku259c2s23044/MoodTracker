@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Daily Mood Tracker</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="home-body">
+    <div class="container">
+      <h2>How are you feeling today?</h2>
+      <select id="mood">
+        <option value="Happy">😊 Happy</option>
+        <option value="Sad">😢 Sad</option>
+        <option value="Angry">😠 Angry</option>
+        <option value="Excited">🤩 Excited</option>
+        <option value="Calm">😌 Calm</option>
+      </select>
+      <textarea id="note" placeholder="Write about your day..."></textarea>
+      <button onclick="saveMood()">Save Mood</button>
+      <p id="save-msg"></p>
+    </div>
+    <script src="js/script.js"></script>
+  </body>
+</html>
